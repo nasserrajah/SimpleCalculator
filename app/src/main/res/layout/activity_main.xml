@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#121212"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Calculator Display with Expression and Result -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:orientation="vertical"
+        android:background="#1E1E1E"
+        android:padding="16dp"
+        android:gravity="end|center_vertical">
+
+        <!-- Expression Display (shows 57×30) -->
+        <TextView
+            android:id="@+id/tvExpression"
+            android:text="57×30"
+            android:textSize="24sp"
+            android:textColor="#888888"
+            android:gravity="end"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Result Display (shows 1,710) -->
+        <TextView
+            android:id="@+id/tvDisplay"
+            android:text="1,710"
+            android:textSize="48sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:gravity="end"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <!-- Button Panel -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="16dp"
+        android:columnCount="4"
+        android:rowCount="5">
+
+        <!-- Row 1 -->
+        <Button
+            android:id="@+id/btnClear"
+            android:text="C"
+            style="@style/OperatorButton" />
+
+        <Button
+            android:id="@+id/btnParenthesis"
+            android:text="( )"
+            style="@style/OperatorButton" />
+
+        <Button
+            android:id="@+id/btnPercent"
+            android:text="%"
+            style="@style/OperatorButton" />
+
+        <Button
+            android:id="@+id/btnDivide"
+            android:text="÷"
+            style="@style/OperatorButton" />
+
+        <!-- Row 2 -->
+        <Button
+            android:id="@+id/btn7"
+            android:text="7"
+            style="@style/CalcButton" />
+
+        <Button
+            android:id="@+id/btn8"
+            android:text="8"
+            style="@style/CalcButton" />
+
+        <Button
+            android:id="@+id/btn9"
+            android:text="9"
+            style="@style/CalcButton" />
+
+        <Button
+            android:id="@+id/btnMultiply"
+            android:text="×"
+            style="@style/OperatorButton" />
+
+        <!-- Row 3 -->
+        <Button
+            android:id="@+id/btn4"
+            android:text="4"
+            style="@style/CalcButton" />
+
+        <Button
+            android:id="@+id/btn5"
+            android:text="5"
+            style="@style/CalcButton" />
+
+        <Button
+            android:id="@+id/btn6"
+            android:text="6"
+            style="@style/CalcButton" />
+
+        <Button
+            android:id="@+id/btnSubtract"
+            android:text="−"
+            style="@style/OperatorButton" />
+
+        <!-- Row 4 -->
+        <Button
+            android:id="@+id/btn1"
+            android:text="1"
+            style="@style/CalcButton" />
+
+        <Button
+            android:id="@+id/btn2"
+            android:text="2"
+            style="@style/CalcButton" />
+
+        <Button
+            android:id="@+id/btn3"
+            android:text="3"
+            style="@style/CalcButton" />
+
+        <Button
+            android:id="@+id/btnAdd"
+            android:text="+"
+            style="@style/OperatorButton" />
+
+        <!-- Row 5 -->
+        <Button
+            android:id="@+id/btnPlusMinus"
+            android:text="+/−"
+            style="@style/CalcButton" />
+
+        <Button
+            android:id="@+id/btn0"
+            android:text="0"
+            style="@style/CalcButton" />
+
+        <Button
+            android:id="@+id/btnDot"
+            android:text="."
+            style="@style/CalcButton" />
+
+        <Button
+            android:id="@+id/btnEqual"
+            android:text="="
+            style="@style/EqualButton" />
+
+    </GridLayout>
+
+</LinearLayout>
